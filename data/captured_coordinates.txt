@@ -1,0 +1,5 @@
+# Captured Coordinates
+# Generated: 2025-11-06 00:53:30
+
+date=842,529
+year=842,529
