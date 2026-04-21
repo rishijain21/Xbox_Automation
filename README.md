@@ -1,186 +1,116 @@
-
-
-```markdown
 # 🎮 Xbox Automation System
 
-> **Fully Automated Xbox Account Creation using Python, PyAutoGUI & SmailPro**
+> A Python-based automation project built while exploring UI automation, screen interaction & OTP handling
 
-![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-macOS-lightgrey.svg)
-![Automation](https://img.shields.io/badge/Automation-Full-green.svg)
-![License](https://img.shields.io/badge/License-Educational%20Use%20Only-red.svg)
-
-
-
-## 🚀 Overview
-
-The **Xbox Automation System** is a Python-based project that automates the complete Xbox account creation process — from temporary email generation to OTP verification and profile setup — **without any manual input**.  
-
-It demonstrates advanced **UI automation**, **timing control**, and **screen interaction** using `PyAutoGUI` and is ideal for **educational and testing purposes**.
+![Python](https://img.shields.io/badge/Python-3.7+-blue?style=flat-square&logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-macOS-lightgrey?style=flat-square&logo=apple)
+![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-Automation-green?style=flat-square)
+![Purpose](https://img.shields.io/badge/Purpose-Learning%20%26%20Exploration-orange?style=flat-square)
 
 ---
 
-## 🧠 Core Stack
+## 📌 About The Project
 
-| Component | Purpose |
-|------------|----------|
-| 🐍 **Python 3.7+** | Base programming language |
-| 🖱️ **PyAutoGUI** | Mouse & keyboard automation |
-| 📋 **Pyperclip** | Clipboard handling |
-| 🖼️ **Pillow (PIL)** | Screenshot capture |
-| 📧 **SmailPro** | Temporary email generation |
+This project was built as a **personal learning exploration** into Python automation. The goal was to understand how UI automation works — including mouse/keyboard control, screen interaction, clipboard handling, and OTP extraction — using `PyAutoGUI` and related libraries.
+
+> 🧪 **Type:** Personal Learning Project
+> 🎯 **Goal:** Explore Python UI automation concepts
+> 📅 **Built:** November 2025
 
 ---
 
-## ✨ Key Features
+## 🧠 What I Learned
 
-- 🔄 **End-to-End Automation:** Handles the entire signup flow automatically  
-- 📧 **Temp Email Integration:** Auto-creates Gmail addresses via SmailPro  
-- 📱 **OTP Extraction:** Automatically reads and inputs verification codes  
-- 🎂 **Profile Setup:** Fills in user details and date of birth  
-- 🧩 **Debug Tools:** Screenshots and session logs for each step  
-- 🚨 **Failsafe Mode:** Move the mouse to the top-left corner to stop execution  
+- How **PyAutoGUI** controls mouse & keyboard programmatically
+- Managing **timing & delays** for reliable screen automation
+- **Clipboard handling** with Pyperclip
+- **Screenshot capture** with Pillow for debugging automation flows
+- Structuring modular Python automation scripts
+- Reading & parsing dynamic data (OTP codes, emails) from the screen
 
 ---
 
-## 🗂️ Project Structure
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+| Library | Purpose |
+|---|---|
+| **PyAutoGUI** | Mouse & keyboard automation |
+| **Pyperclip** | Clipboard read/write |
+| **Pillow (PIL)** | Screenshot capture & image processing |
+| **SmailPro** | Temporary email generation |
+
+---
+
+## 📁 Project Structure
 
 ```
-
-XBox_Automation/
-├── README.md
-├── LICENSE
-├── requirements.txt
+Xbox_Automation/
+│
+├── main.py                         # Entry point
+├── requirements.txt                # Dependencies
+├── setup.py                        # Setup config
+│
 ├── scripts/
-│   └── updated_xbox_automation_with_birthdate.py
-│   ├── complete_xbox_automation.py
-│   ├── coordinate_finder.py
-│   ├── full_automation.py
-│   ├── smailpro_automation.py
 │   ├── step1_browser_navigation.py
 │   ├── step2_click_create_button.py
-│   ├── step_by_step.py
-│   ├── step_by_step_organized.py
-│   └── test_automation.py
+│   ├── smailpro_automation.py
+│   ├── coordinate_finder.py
+│   └── full_automation.py
+│
 ├── data/
-│   ├── generated_email.txt
-│   ├── otp_code.txt
-│   └── session_logs.txt
-└── screenshots/
-└── debug/
-├── smailpro_loaded_*.png
-├── otp_selected_*.png
-└── birthdate_completed_*.png
-
-````
-
----
-
-## ⚡ Quick Start
-
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/rishijain/XBox_Automation.git
-cd XBox_Automation
-````
-
-### 2️⃣ Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 3️⃣ Run the Automation
-
-```bash
-python scripts/step2_click_create_button.py 
+│   ├── generated_email.txt         # Temp email log
+│   ├── otp_code.txt                # OTP log
+│   └── session_logs.txt            # Step-by-step activity log
+│
+└── screenshots/debug/              # Captured frames for debugging
 ```
 
 ---
 
-## ⚙️ Configuration
+## ✨ Key Concepts Explored
 
-### 🐢 Adjust Delay (for slower systems)
+- 🖱️ **UI Automation** — controlling browser interactions without manual input
+- ⏱️ **Timing Control** — handling delays for real-world screen state changes
+- 📋 **Clipboard Automation** — reading & writing data programmatically
+- 🖼️ **Debug Screenshots** — capturing screen state at each automation step
+- 🚨 **Failsafe Handling** — graceful stops to prevent runaway automation
 
-In the main script:
+---
+
+## ⚙️ Configuration Explored
 
 ```python
+# Adjusting delays for system speed
 BASE_DELAY = 1.5
 EXTRA_DELAY = 2.5
-```
 
-### 🎂 Change Birth Year
-
-```python
-pyautogui.write('1998')  # Adjust birth year in step12_complete_birthdate()
-```
-
-### 📍 Find Your Screen Coordinates
-
-```python
+# Finding screen coordinates
 import pyautogui, time
-print("Move mouse to target within 5s...")
 time.sleep(5)
 print(pyautogui.position())
 ```
 
 ---
 
-## 🧩 Debugging & Logs
+## 🔮 Concepts to Explore Further
 
-All runtime data is stored for debugging:
-
-* 🧾 `data/session_logs.txt` → Step-by-step activity log
-* 📧 `data/generated_email.txt` → Last created temp email
-* 🖼️ `screenshots/debug/` → Captured images for each stage
-
----
-
-## ⚖️ License
-
-```
-MIT License (Modified for Educational Use)
-
-Copyright (c) 2025 Rishi Jain
-
-Permission is granted for educational and research purposes only.
-Commercial use, resale, or mass account generation is prohibited.
-```
+- [ ] Multi-browser support (Firefox, Safari)
+- [ ] AI-based element recognition
+- [ ] GUI setup for coordinate calibration
+- [ ] Integration with Selenium for web automation
 
 ---
 
 ## 👨‍💻 Author
 
-**Rishi Jain**
-🚀 Full Stack & Automation Engineer
-🔗 [GitHub](https://github.com/rishijain)
-📅 *Project Start: November 2025*
+**Rishi Jain** — Software Developer at Infosys
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rishi--jainn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rishi-jainn/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=flat-square&logo=github)](https://rishijain21.github.io/rishi-jain/)
+[![GitHub](https://img.shields.io/badge/GitHub-rishijain21-black?style=flat-square&logo=github)](https://github.com/rishijain21)
 
 ---
 
-## 🌟 Support
-
-If you find this project useful:
-
-* ⭐ **Star** the repository
-* 🪄 Fork and customize it
-* 🐛 Report issues via [GitHub Issues](https://github.com/rishijain/XBox_Automation/issues)
-
----
-
-## 🔮 Roadmap
-
-* 🌐 Multi-browser support (Firefox, Safari)
-* 📱 Mobile automation support
-* 🧠 AI-based element recognition
-* 🧩 GUI setup for coordinate calibration
-
----
-
-**🎮 Xbox Automation System**
-*“Automate responsibly. Learn endlessly.”*
-📅 *Last Updated: November 2025*
-
-```
-
-
+<p align="center"><em>"Always exploring, always learning."</em> — <strong>Rishi Jain</strong></p>
